@@ -1,0 +1,67 @@
+name: update pacman
+
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/pacman.yml'
+
+jobs:
+  update:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate pacman graphs
+        run: |
+          npx --yes pacman-contribution-graph \
+            --platform github \
+            --username "${{ github.repository_owner }}" \
+            --gameTheme github-dark \
+            --output assets/pacman-dark.svg
+          npx --yes pacman-contribution-graph \
+            --platform github \
+            --username "${{ github.repository_owner }}" \
+            --gameTheme github \
+            --output assets/pacman-light.svg
+
+      - name: Recolor to strawberry pink
+        run: |
+          sed -i \
+            -e 's/#0e4429/#8a2a55/g' \
+            -e 's/#26a641/#d6336c/g' \
+            -e 's/#39d353/#ff4d8d/g' \
+            -e 's|<desc>Generated with pacman-contribution-graph on [^<]*</desc>|<desc>pacman contribution graph</desc>|' \
+            -e 's|<generatedOn>[^<]*</generatedOn>|<generatedOn>daily</generatedOn>|' \
+            assets/pacman-dark.svg
+          sed -i \
+            -e 's/#9be9a8/#ffc2d4/g' \
+            -e 's/#216e39/#8a1f4d/g' \
+            -e 's/#30a14e/#d6336c/g' \
+            -e 's|<desc>Generated with pacman-contribution-graph on [^<]*</desc>|<desc>pacman contribution graph</desc>|' \
+            -e 's|<generatedOn>[^<]*</generatedOn>|<generatedOn>daily</generatedOn>|' \
+            assets/pacman-light.svg
+
+      - name: Commit only when the graph actually changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/pacman-dark.svg assets/pacman-light.svg
+          if git diff --staged --quiet; then
+            echo "contribution graph unchanged, nothing to commit"
+          else
+            git commit -m "chore: 更新吃豆人贡献动画"
+            git push
+          fi
