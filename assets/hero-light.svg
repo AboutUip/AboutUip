@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="100%" height="240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="小萱baibai · 全栈工程师">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4d8d" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ff4d8d" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ff4d8d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff4d8d" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#a78bfa" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1f2328" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="240" fill="url(#bg)"/>
+  <rect width="1200" height="240" fill="url(#grid)"/>
+
+  <rect x="-300" y="0" width="300" height="240" fill="url(#sweep)">
+    <animate attributeName="x" from="-300" to="1200" dur="9s" repeatCount="indefinite"/>
+  </rect>
+
+  <g transform="translate(96 74)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" dur="4.2s" repeatCount="indefinite"/>
+      <path d="M32 16c13 0 21 13 21 25 0 14-9 24-21 24S11 55 11 41c0-12 8-25 21-25z" fill="#ff4d8d"/>
+      <path d="M32 16c13 0 21 13 21 25 0 14-9 24-21 24z" fill="#d61f5a" opacity="0.3"/>
+      <path d="M32 8c-7 0-11 4-11 8h22c0-4-4-8-11-8z" fill="#10b981"/>
+      <circle cx="24" cy="35" r="2" fill="#ffd1dc"/>
+      <circle cx="34" cy="31" r="2" fill="#ffd1dc"/>
+      <circle cx="40" cy="41" r="2" fill="#ffd1dc"/>
+      <circle cx="28" cy="47" r="2" fill="#ffd1dc"/>
+      <circle cx="36" cy="52" r="2" fill="#ffd1dc"/>
+    </g>
+  </g>
+
+  <text x="176" y="126" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="52" font-weight="600" fill="#1f2328">小萱baibai</text>
+  <text x="178" y="164" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="18" fill="#59636e">全栈工程师 · 独立开发者</text>
+
+  <text x="1128" y="210" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,'Courier New',monospace" font-size="13" fill="#818b98">open source · since 2025.11</text>
+
+  <rect x="0" y="238" width="1200" height="2" fill="url(#rule)"/>
+</svg>

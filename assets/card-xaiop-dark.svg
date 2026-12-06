@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" width="100%" height="150" role="img" aria-label="XAIOP">
+  <rect x="1" y="1" width="398" height="148" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <circle cx="28" cy="34" r="5" fill="#ED8B00"/>
+  <text x="42" y="38" font-family="ui-monospace,'SF Mono',Consolas,'Courier New',monospace" font-size="12" fill="#8b949e">Java</text>
+  <text x="24" y="78" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="600" fill="#e6edf3">XAIOP</text>
+  <text x="24" y="106" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="13" fill="#8b949e">流式光标构造线协议</text>
+  <text x="372" y="130" text-anchor="end" font-family="ui-monospace,'SF Mono',Consolas,'Courier New',monospace" font-size="15" fill="#8b949e">&#8599;</text>
+</svg>

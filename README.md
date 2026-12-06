@@ -1,23 +1,12 @@
-<div align="center">
-
-# 🍓 小萱baibai
-
-<sub>全栈工程师 · 独立开发者</sub>
-
-</div>
-
-<table align="center">
-<tr>
-<td>
-
-🔴 🟡 🟢 &nbsp;&nbsp; <sub>baibai@github ~</sub>
-
-</td>
-</tr>
-<tr>
-<td>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" alt="小萱baibai · 全栈工程师 · 独立开发者" width="100%" />
+</picture>
 
 ```
+🔴 🟡 🟢   baibai@github ~
+
 ❯ whoami
 小萱baibai · 全栈工程师 · 独立开发者
 
@@ -34,9 +23,38 @@ Conductor  ZMusic
 ❯ █
 ```
 
-</td>
-</tr>
-</table>
+<div align="center">
+
+<sub>SELECTED WORK</sub>
+
+</div>
+
+<p align="center">
+  <a href="https://github.com/AboutUip/ZMusic"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-zmusic-dark.svg" /><img src="./assets/card-zmusic-light.svg" alt="ZMusic" width="49%" /></picture></a>
+  <a href="https://github.com/AboutUip/ZerOS-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-zeros-system-dark.svg" /><img src="./assets/card-zeros-system-light.svg" alt="ZerOS-System" width="49%" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AboutUip/ZeroTrustChat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-zerotrustchat-dark.svg" /><img src="./assets/card-zerotrustchat-light.svg" alt="ZeroTrustChat" width="49%" /></picture></a>
+  <a href="https://github.com/AboutUip/ObjectiveR"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-objectiver-dark.svg" /><img src="./assets/card-objectiver-light.svg" alt="ObjectiveR" width="49%" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AboutUip/SAX-RAG"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-sax-rag-dark.svg" /><img src="./assets/card-sax-rag-light.svg" alt="SAX-RAG" width="49%" /></picture></a>
+  <a href="https://github.com/AboutUip/XAIOP"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-xaiop-dark.svg" /><img src="./assets/card-xaiop-light.svg" alt="XAIOP" width="49%" /></picture></a>
+</p>
+
+<div align="center">
+
+<sub>CONTRIBUTIONS</sub>
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pacman-light.svg" />
+  <img src="./assets/pacman-dark.svg" alt="吃豆人吃掉贡献图" width="100%" />
+</picture>
 
 <br />
 
